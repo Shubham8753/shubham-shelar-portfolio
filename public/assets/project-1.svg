@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Myntra Bharat AI app mockup" font-family="Inter, system-ui, sans-serif">
+<rect width="1600" height="1000" fill="#1b1226"/>
+<g stroke="#46305c" stroke-width="3"><path d="M480 355H580M1020 575H1120"/></g>
+<rect x="140" y="300" width="340" height="110" rx="22" fill="#2b1c3b"/>
+<text x="172" y="345" font-size="20" fill="#a58bbd">Occasion</text><text x="172" y="385" font-size="30" fill="#f6eef8">Wedding, Pune</text>
+<rect x="1120" y="520" width="340" height="110" rx="22" fill="#2b1c3b"/>
+<text x="1152" y="565" font-size="20" fill="#a58bbd">Budget</text><text x="1152" y="605" font-size="30" fill="#f6eef8">Under ₹5,000</text>
+<rect x="560" y="80" width="480" height="840" rx="60" fill="#2b1c3b" stroke="#46305c" stroke-width="4"/>
+<rect x="584" y="104" width="432" height="792" rx="40" fill="#120a1a"/>
+<text x="616" y="168" font-size="30" font-weight="500" fill="#f6eef8">Bharat AI</text>
+<rect x="616" y="196" width="368" height="52" rx="26" fill="#2b1c3b"/><text x="646" y="229" font-size="20" fill="#a58bbd">Find a festive look</text>
+<g fill="#3b2452"><rect x="616" y="272" width="176" height="230" rx="22"/><rect x="808" y="272" width="176" height="230" rx="22"/><rect x="616" y="522" width="176" height="230" rx="22"/><rect x="808" y="522" width="176" height="230" rx="22"/></g>
+<g fill="#ff7aa8"><circle cx="704" cy="332" r="20"/><path d="M664 366h80l14 110h-108z"/></g>
+<g fill="#c9a0ff"><circle cx="896" cy="332" r="20"/><path d="M858 366h76l20 110h-116z"/></g>
+<g fill="#ffb37a"><circle cx="704" cy="582" r="20"/><path d="M666 616h76l12 110h-100z"/></g>
+<g fill="#7ad7c8"><circle cx="896" cy="582" r="20"/><path d="M856 616h80l10 110h-100z"/></g>
+<rect x="616" y="772" width="368" height="100" rx="26" fill="#ff7aa8"/>
+<text x="642" y="814" font-size="22" font-weight="500" fill="#1b1226">Styled 3 looks for a wedding</text>
+<text x="642" y="846" font-size="17" fill="#5a2340">Powered by Gemini</text>
+</svg>

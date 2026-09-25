@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Premium client website mockup" font-family="Inter, system-ui, sans-serif">
+<rect width="1600" height="1000" fill="#18181b"/>
+<rect x="180" y="120" width="1240" height="760" rx="22" fill="#f4f3f0"/>
+<rect x="180" y="120" width="1240" height="58" rx="22" fill="#e6e4df"/><rect x="180" y="150" width="1240" height="28" fill="#e6e4df"/>
+<g fill="#c9c5bd"><circle cx="222" cy="149" r="7"/><circle cx="250" cy="149" r="7"/><circle cx="278" cy="149" r="7"/></g>
+<rect x="520" y="133" width="560" height="32" rx="16" fill="#f4f3f0"/>
+<rect x="240" y="226" width="90" height="10" rx="5" fill="#18181b"/>
+<g fill="#a8a29e"><rect x="700" y="228" width="60" height="8" rx="4"/><rect x="790" y="228" width="60" height="8" rx="4"/><rect x="880" y="228" width="60" height="8" rx="4"/></g>
+<text x="236" y="410" font-size="118" font-weight="300" fill="#18181b">Crafted for</text>
+<text x="236" y="530" font-size="118" font-weight="300" fill="#18181b">your brand.</text>
+<g fill="#a8a29e"><rect x="240" y="590" width="420" height="12" rx="6"/><rect x="240" y="622" width="340" height="12" rx="6"/></g>
+<rect x="240" y="690" width="210" height="58" fill="#18181b"/><rect x="470" y="690" width="210" height="58" fill="none" stroke="#18181b" stroke-width="2"/>
+<rect x="940" y="230" width="440" height="560" fill="#b9c7bd"/><circle cx="1160" cy="450" r="130" fill="#9db2a4"/><path d="M940 790V640q220-120 440 0v150z" fill="#8aa08f"/>
+<rect x="1300" y="520" width="200" height="380" rx="30" fill="#18181b" stroke="#f4f3f0" stroke-width="5"/>
+<rect x="1322" y="560" width="156" height="300" rx="14" fill="#f4f3f0"/>
+<g fill="#18181b"><rect x="1338" y="590" width="100" height="14" rx="4"/><rect x="1338" y="616" width="70" height="14" rx="4"/></g><rect x="1338" y="668" width="124" height="110" fill="#b9c7bd"/>
+</svg>

@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-stone-950 text-stone-50;
+  }
+}
+
+body {
+  background: #101416;
+  color: #f1f5f2;
+}
+
+.bg-stone-50,
+.bg-white {
+  background-color: #101416 !important;
+}
+
+.bg-stone-100 {
+  background-color: #1b2224 !important;
+}
+
+.text-stone-950 {
+  color: #f1f5f2 !important;
+}
+
+.text-stone-600 {
+  color: #aab7b5 !important;
+}
+
+.text-stone-700 {
+  color: #c4cecb !important;
+}
+
+.text-stone-50 {
+  color: #f1f5f2 !important;
+}
+
+.border-stone-200 {
+  border-color: #2b3536 !important;
+}
+
+.bg-stone-950 {
+  background-color: #0a0d0e !important;
+}
+
+button.bg-stone-950,
+a.bg-stone-950 {
+  background-color: #c9f36b !important;
+  color: #101416 !important;
+}
+
+nav.bg-stone-50\/80 {
+  background-color: rgba(16, 20, 22, 0.88) !important;
+  border-color: #2b3536 !important;
+}
+
+/* Custom animations */
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 25s linear infinite;
+}
+
+@keyframes hero-copy-in {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-hero-copy {
+  animation: hero-copy-in 900ms ease-out both;
+}
+
+.has-cursor, .has-cursor a, .has-cursor button { cursor: none; }
+
+/* Focus styles for accessibility */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  @apply outline-2 outline-offset-2 outline-stone-950;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
