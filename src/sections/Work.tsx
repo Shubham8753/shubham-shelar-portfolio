@@ -18,7 +18,7 @@ const Work: React.FC = () => {
       category: 'AI Fashion Experience',
       description: 'An AI-powered fashion recommendation and styling platform leveraging Google Gemini for personalized product recommendations.',
       technologies: ['React', 'TypeScript', 'Golang', 'Gemini', 'Redis', 'GORM'],
-      image: '/assets/project-1.svg',
+      image: `${import.meta.env.BASE_URL}assets/project-1.svg`,
     },
     {
       id: '2',
@@ -26,7 +26,7 @@ const Work: React.FC = () => {
       category: 'Career Navigation',
       description: 'AI career guidance platform with ATS analysis, semantic matching, skill-gap analysis and personalized learning roadmaps.',
       technologies: ['React', 'Node.js', 'MongoDB', 'Generative AI'],
-      image: '/assets/project-2.svg',
+      image: `${import.meta.env.BASE_URL}assets/project-2.svg`,
     },
     {
       id: '3',
@@ -34,7 +34,7 @@ const Work: React.FC = () => {
       category: 'Resume Analysis',
       description: 'Advanced ATS system for resume/JD analysis, missing skills identification, and project recommendations.',
       technologies: ['React', 'Express', 'MongoDB', 'AI Integration'],
-      image: '/assets/project-3.svg',
+      image: `${import.meta.env.BASE_URL}assets/project-3.svg`,
     },
     {
       id: '4',
@@ -42,7 +42,7 @@ const Work: React.FC = () => {
       category: 'Web Design & Development',
       description: 'Selected high-impact client projects featuring custom design, full-stack development and interactive experiences.',
       technologies: ['React', 'TypeScript', 'GSAP', 'Tailwind CSS'],
-      image: '/assets/project-4.svg',
+      image: `${import.meta.env.BASE_URL}assets/project-4.svg`,
     },
   ];
 
@@ -69,6 +69,8 @@ const Work: React.FC = () => {
                 <img
                   src={project.image}
                   alt={project.title}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
               </div>

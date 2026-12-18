@@ -74,7 +74,7 @@ const Services: React.FC = () => {
                 ))}
               </div>
               <a
-                href="#"
+                href="#contact"
                 className="inline-flex items-center gap-2 text-stone-950 font-medium group-hover:gap-3 transition-all"
               >
                 Learn More

@@ -13,7 +13,7 @@ export default function Hero() {
         <div className="relative z-10 max-w-xl animate-hero-copy">
           <p className="mb-6 text-xs font-medium uppercase tracking-[0.4em] text-lime-300">AI Engineer</p>
           <h1 className="max-w-lg text-5xl font-semibold leading-[0.98] tracking-tight text-stone-50 sm:text-6xl md:text-7xl">
-            Hi, I&apos;m Shubham
+            Shubham Shelar
           </h1>
           <p className="mt-6 max-w-md text-xl font-light leading-relaxed text-lime-100/90 md:text-2xl">AI Engineer</p>
           <p className="mt-5 max-w-md text-base leading-relaxed text-stone-300 md:text-lg">
@@ -28,7 +28,7 @@ export default function Hero() {
         <div className="relative flex min-h-[52vh] items-end justify-center md:h-[92vh] md:min-h-0 md:items-end">
           <div className="absolute bottom-[8%] h-3/4 w-4/5 rounded-full bg-lime-300/10 blur-3xl" />
           <img
-            src="/assets/hero/portrait.webp"
+            src={`${import.meta.env.BASE_URL}assets/hero/portrait.webp`}
             alt="Portrait of Shubham Shelar"
             onLoad={() => setImageLoaded(true)}
             className={`relative z-10 h-auto max-h-[72vh] w-full max-w-[720px] object-contain object-bottom mix-blend-lighten transition-all duration-1000 md:max-h-[96vh] ${imageLoaded ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}

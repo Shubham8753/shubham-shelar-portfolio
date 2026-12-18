@@ -43,9 +43,9 @@ const Navigation: React.FC = () => {
                 {item}
               </a>
             ))}
-            <button className="px-6 py-2 bg-stone-950 text-stone-50 text-sm uppercase tracking-wider rounded-sm hover:bg-stone-800 transition-colors">
+            <a href="#contact" className="px-6 py-2 bg-stone-950 text-stone-50 text-sm uppercase tracking-wider rounded-sm hover:bg-stone-800 transition-colors">
               Let's Work Together
-            </button>
+            </a>
           </div>
 
           {/* Mobile Menu Button */}
@@ -77,9 +77,9 @@ const Navigation: React.FC = () => {
                 {item}
               </a>
             ))}
-            <button className="w-full py-4 bg-stone-950 text-stone-50 uppercase tracking-wider rounded-sm mt-8">
+            <a href="#contact" onClick={() => setIsOpen(false)} className="w-full py-4 bg-stone-950 text-stone-50 uppercase tracking-wider rounded-sm mt-8 text-center">
               Let's Work Together
-            </button>
+            </a>
           </div>
         </div>
       )}

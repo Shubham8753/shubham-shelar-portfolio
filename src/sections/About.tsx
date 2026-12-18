@@ -18,7 +18,7 @@ const About: React.FC = () => {
         <div className="grid md:grid-cols-2 gap-12 mb-16">
           <div>
             <p className="text-lg text-stone-600 leading-relaxed mb-6">
-              I build AI-powered products and the interfaces around them, combining engineering, design and interaction.
+              I&apos;m Shubham Shelar, an AI Engineer building AI-powered products and the interfaces around them, combining engineering, design and interaction.
             </p>
             <p className="text-lg text-stone-600 leading-relaxed">
               Generative AI, full-stack development, interactive web experiences, UI/UX and creative development, all in one practice.

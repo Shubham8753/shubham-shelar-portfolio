@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shubham8753.github.io/shubham-shelar-portfolio/sitemap.xml

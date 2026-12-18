@@ -37,17 +37,19 @@ function App() {
     <div className="bg-stone-50 text-stone-950">
       <CustomCursor />
       <Navigation />
-      <Hero />
-      <About />
-      <Work />
-      <Skills />
-      <Services />
-      <WhyWorkWithMe />
-      <Achievements />
-      <Community />
-      <Testimonials />
-      <Contact />
-      <FinalCTA />
+      <main>
+        <Hero />
+        <About />
+        <Work />
+        <Skills />
+        <Services />
+        <WhyWorkWithMe />
+        <Achievements />
+        <Community />
+        <Testimonials />
+        <Contact />
+        <FinalCTA />
+      </main>
       <Footer />
     </div>
   );

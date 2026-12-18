@@ -211,6 +211,15 @@ npm run preview
 }
 ```
 
+## Search engine indexing
+
+- The page title, canonical URL, social preview metadata, and Person/WebSite JSON-LD are defined in `index.html`.
+- Vite copies `public/robots.txt` and `public/sitemap.xml` into the deployed output. The sitemap lists only the canonical portfolio homepage.
+- For Google Search Console, add the URL-prefix property `https://shubham8753.github.io/shubham-shelar-portfolio/`. If you choose HTML tag verification, paste the exact meta tag supplied by Google into `index.html` inside `<head>`, replacing the marked comment; do not use a placeholder token.
+- After verification and deployment, submit `https://shubham8753.github.io/shubham-shelar-portfolio/sitemap.xml` in Search Console and request indexing for the homepage.
+- This is a client-rendered React application. Google can render JavaScript, but discovery may take longer than with pre-rendered HTML; consider static pre-rendering only if Search Console reports rendering or indexing problems.
+- GitHub Pages project sites are hosted beneath a path on `github.io`. The deployed `robots.txt` is consequently under the project path, not the host-level `/robots.txt`; the latter can only be managed by the owner of the `shubham8753.github.io` site. Submit the sitemap directly in Search Console as well.
+
 ## ⚡ Performance Optimizations
 
 - **Image Optimization:** Use WebP format, compress to < 200KB
